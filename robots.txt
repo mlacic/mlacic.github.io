@@ -1,0 +1,7 @@
+# The page is meant to be found. The CV PDF is kept out of crawls, since PDFs
+# are a common source for address harvesters.
+User-agent: *
+Disallow: /documents/
+Allow: /
+
+Sitemap: https://mlacic.github.io/sitemap.xml
