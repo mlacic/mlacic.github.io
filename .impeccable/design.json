@@ -1,72 +1,89 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T17:41:14Z",
-  "title": "Design System: Mario Lacić Personal Site",
+  "generatedAt": "2026-12-13T12:37:16Z",
+  "title": "Design System: Personal Site",
   "extensions": {
     "colorMeta": {
       "paper": {
         "role": "neutral",
         "displayName": "Cool Paper",
-        "canonical": "#f5f6fa",
-        "tonalRamp": ["#1b1d25", "#343742", "#505462", "#6d7280", "#8e929d", "#afb2bc", "#d1d3da", "#f5f6fa"]
+        "canonical": "#f4f7fa",
+        "tonalRamp": ["#18242c", "#2e3d47", "#45545f", "#62727d", "#82919b", "#a4b1b9", "#c8d2d8", "#f4f7fa"]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Near-black Ink",
-        "canonical": "#10131c",
-        "tonalRamp": ["#10131c", "#292c35", "#44474f", "#62656c", "#81838a", "#a2a4aa", "#c5c6ca", "#f3f3f4"]
+        "displayName": "Deep Ink",
+        "canonical": "#0f1b24",
+        "tonalRamp": ["#0f1b24", "#26343c", "#3f4c54", "#5b6870", "#78848b", "#9ba6ac", "#c1c9cd", "#f1f4f5"]
       },
       "muted": {
         "role": "neutral",
         "displayName": "Muted Slate",
-        "canonical": "#4a5163",
-        "tonalRamp": ["#1f232e", "#343946", "#4a5163", "#626979", "#7e8492", "#9da2ad", "#c0c3ca", "#f0f1f3"]
+        "canonical": "#45566a",
+        "tonalRamp": ["#17232f", "#2e3e4d", "#45566a", "#5f7083", "#7d8d9d", "#9daab7", "#c3ccd4", "#f0f3f5"]
       },
       "hairline": {
         "role": "neutral",
-        "displayName": "Hairline Periwinkle",
-        "canonical": "#d3d8e6",
-        "tonalRamp": ["#252936", "#444957", "#646a78", "#848a98", "#a5aab6", "#bfc3ce", "#d3d8e6", "#f7f8fa"]
+        "displayName": "Cool Hairline",
+        "canonical": "#cfdae3",
+        "tonalRamp": ["#25333c", "#45545e", "#65747d", "#84929a", "#a3afb6", "#b9c5cb", "#cfdae3", "#f7f9fa"]
       },
-      "blue": {
+      "navy": {
         "role": "primary",
-        "displayName": "Contract Blue",
-        "canonical": "#1c3fb7",
-        "tonalRamp": ["#101d5a", "#142e8f", "#1c3fb7", "#4564c5", "#7088d5", "#9aaae2", "#c0c9ed", "#f0f2fc"]
+        "displayName": "Deep Fjord Navy",
+        "canonical": "#12384d",
+        "tonalRamp": ["#0b2736", "#12384d", "#2c5368", "#486d80", "#668796", "#87a2af", "#b1c4cc", "#eef4f6"]
       },
-      "blue-deep": {
+      "navy-deep": {
         "role": "primary",
-        "displayName": "Deep Contract Blue",
-        "canonical": "#142e8f",
-        "tonalRamp": ["#0b153e", "#142e8f", "#324ba2", "#566bc0", "#7a8cd3", "#a1afe2", "#c5cdef", "#f1f3fc"]
+        "displayName": "Deep Fjord Navy",
+        "canonical": "#0b2736",
+        "tonalRamp": ["#081c27", "#0b2736", "#294653", "#48636e", "#68808a", "#899fa8", "#b4c4ca", "#edf3f5"]
       },
       "tint": {
-        "role": "primary",
-        "displayName": "Blue Tint",
-        "canonical": "#dfe4f5",
-        "tonalRamp": ["#1b2d70", "#3c509e", "#6072b9", "#8291ca", "#a2afd9", "#bdc7e4", "#dfe4f5", "#f9faff"]
+        "role": "tertiary",
+        "displayName": "Quiet Sky",
+        "canonical": "#dce9f3",
+        "tonalRamp": ["#172d3d", "#2f4e61", "#4a6b7d", "#668798", "#839fab", "#a2b9c4", "#c0d3dc", "#f4f8fa"]
       },
-      "on-blue": {
-        "role": "primary",
-        "displayName": "Blue-field Text",
-        "canonical": "#c9d2f2",
-        "tonalRamp": ["#172657", "#2b438a", "#5168ac", "#7185be", "#91a0ce", "#aeb9de", "#c9d2f2", "#f2f4fc"]
+      "on-navy": {
+        "role": "tertiary",
+        "displayName": "Navy-field Sky",
+        "canonical": "#bfd3e0",
+        "tonalRamp": ["#172c3a", "#345164", "#506f81", "#6d8c9c", "#89a7b5", "#a4bdc9", "#bfd3e0", "#f1f6f8"]
+      },
+      "sun": {
+        "role": "secondary",
+        "displayName": "Press Amber",
+        "canonical": "#f2b33d",
+        "tonalRamp": ["#4b2d0a", "#815113", "#b4771e", "#d8952b", "#f2b33d", "#f5c66a", "#f8d995", "#fff8e9"]
+      },
+      "sun-deep": {
+        "role": "secondary",
+        "displayName": "Deep Press Amber",
+        "canonical": "#e8a22a",
+        "tonalRamp": ["#432807", "#75450d", "#a66415", "#c9801e", "#e8a22a", "#efb953", "#f4cf84", "#fff7e8"]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Young Serif Display",
-        "purpose": "The name and other name-like display moments.",
+        "purpose": "The name in the compact hero, set beside the circular portrait.",
         "source": "assets/fonts/young-serif-400-latin.woff2"
       },
       "headline": {
         "displayName": "Young Serif Headline",
-        "purpose": "Section headings and blue-band titles.",
+        "purpose": "Section headings and navy-band titles.",
         "source": "assets/fonts/young-serif-400-latin.woff2"
+      },
+      "role": {
+        "displayName": "Schibsted Grotesk Role",
+        "purpose": "The prominent role line directly below the name.",
+        "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
       "title": {
         "displayName": "Schibsted Grotesk Title",
-        "purpose": "Job titles and ordered-step titles.",
+        "purpose": "Experience titles and ordered-step titles.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
       "body": {
@@ -74,20 +91,40 @@
         "purpose": "Plainspoken reading copy and supporting details.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
+      "lede": {
+        "displayName": "Schibsted Grotesk Lede",
+        "purpose": "The hero introduction.",
+        "source": "assets/fonts/schibsted-grotesk-latin.woff2"
+      },
       "label": {
         "displayName": "Schibsted Grotesk Label",
-        "purpose": "Compact labels, metadata, and supporting text.",
+        "purpose": "Fact labels and compact supporting text.",
+        "source": "assets/fonts/schibsted-grotesk-latin.woff2"
+      },
+      "steps": {
+        "displayName": "Schibsted Grotesk Step Copy",
+        "purpose": "Supporting descriptions in the deal sequence.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
       "button": {
         "displayName": "Schibsted Grotesk Button",
-        "purpose": "Action labels in primary and ghost controls.",
+        "purpose": "Action labels in filled and ghost controls.",
+        "source": "assets/fonts/schibsted-grotesk-latin.woff2"
+      },
+      "button-small": {
+        "displayName": "Schibsted Grotesk Small Button",
+        "purpose": "The compact top-bar action label.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
       "date": {
-        "displayName": "Schibsted Grotesk Tabular Date",
-        "purpose": "Timeline dates with stable numeric alignment.",
+        "displayName": "Schibsted Grotesk Date",
+        "purpose": "Experience dates in the compact role layout.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
+      },
+      "address": {
+        "displayName": "Red Hat Mono Address",
+        "purpose": "The contact address, with a slashed zero for exact reading.",
+        "source": "assets/fonts/red-hat-mono-500-email.woff2"
       }
     },
     "shadows": [],
@@ -107,17 +144,12 @@
       {
         "name": "compact-action",
         "value": "30rem",
-        "purpose": "The primary hero action takes a full row below this width."
-      },
-      {
-        "name": "split",
-        "value": "48rem",
-        "purpose": "Label/value sections and experience rows become two-column layouts."
+        "purpose": "The first hero action takes a full row below this width."
       },
       {
         "name": "wide",
         "value": "56rem",
-        "purpose": "The hero, facts, and five-step sequence use their wide layouts."
+        "purpose": "The hero, facts, deal steps, experience proof, About/Background, and contact use their wide layouts."
       }
     ]
   },
@@ -128,7 +160,7 @@
       "refersTo": "button-primary",
       "description": "The primary email action and other filled actions.",
       "html": "<button class=\"ds-btn-primary\" type=\"button\">Email me</button>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0 1.5rem; border: 2px solid var(--blue); border-radius: 4px; background: var(--blue); color: var(--paper); font: 600 1rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-primary:hover { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--paper); } .ds-btn-primary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--sun); border-radius: 0.25rem; background: var(--sun); color: var(--navy); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-primary:hover { background: var(--sun-deep); border-color: var(--sun-deep); color: var(--navy); } .ds-btn-primary:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
     },
     {
       "name": "Ghost Button",
@@ -136,7 +168,15 @@
       "refersTo": "button-ghost",
       "description": "An outlined secondary action that stays quieter than the primary email path.",
       "html": "<button class=\"ds-btn-ghost\" type=\"button\">LinkedIn</button>",
-      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0 1.5rem; border: 2px solid var(--blue); border-radius: 4px; background: transparent; color: var(--blue); font: 600 1rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-ghost:hover { background: var(--tint); color: var(--blue-deep); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--navy); border-radius: 0.25rem; background: transparent; color: var(--navy); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-ghost:hover { background: var(--tint); color: var(--navy-deep); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
+    },
+    {
+      "name": "Band Ghost Button",
+      "kind": "button",
+      "refersTo": "button-band-ghost",
+      "description": "The paper-outlined ghost action used on navy bands.",
+      "html": "<button class=\"ds-btn-band-ghost\" type=\"button\">LinkedIn</button>",
+      "css": ".ds-btn-band-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-band-ghost:hover { background: rgb(244 247 250 / 0.14); color: var(--paper); } .ds-btn-band-ghost:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }"
     },
     {
       "name": "Small Top-bar Button",
@@ -144,78 +184,106 @@
       "refersTo": "button-small",
       "description": "A compact filled email action for the slim top bar.",
       "html": "<button class=\"ds-btn-small\" type=\"button\">Email me</button>",
-      "css": ".ds-btn-small { display: inline-flex; align-items: center; justify-content: center; min-height: 2.5rem; padding: 0 1.125rem; border: 2px solid var(--blue); border-radius: 4px; background: var(--blue); color: var(--paper); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-small:hover { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--paper); } .ds-btn-small:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+      "css": ".ds-btn-small { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: 0 1rem; border: 2px solid var(--sun); border-radius: 0.25rem; background: var(--sun); color: var(--navy); font: 600 0.875rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-small:hover { background: var(--sun-deep); border-color: var(--sun-deep); color: var(--navy); } .ds-btn-small:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
     },
     {
       "name": "Top Navigation",
       "kind": "nav",
       "refersTo": "",
-      "description": "A slim, non-sticky top bar with a serif monogram and one compact email action.",
+      "description": "A slim, non-sticky top bar with a serif mark and one compact amber email action.",
       "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-mark\" href=\"#top\">ML</a><a class=\"ds-nav-action\" href=\"#contact\">Email me</a></nav>",
-      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; } .ds-nav-mark { color: var(--ink); font: 400 1.5rem/1 var(--serif); text-decoration: none; } .ds-nav-mark:hover { color: var(--blue); } .ds-nav-action { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 1.125rem; border: 2px solid var(--blue); border-radius: 4px; background: var(--blue); color: var(--paper); font: 600 0.9375rem/1 var(--sans); text-decoration: none; } .ds-nav-action:hover { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--paper); } .ds-nav-action:focus-visible, .ds-nav-mark:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }"
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding-block: 0.625rem; } .ds-nav-mark { color: var(--ink); font: 400 1.375rem/1 var(--serif); text-decoration: none; } .ds-nav-mark:hover { color: var(--navy); } .ds-nav-action { display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 1rem; border: 2px solid var(--sun); border-radius: 0.25rem; background: var(--sun); color: var(--navy); font: 600 0.875rem/1 var(--sans); text-decoration: none; } .ds-nav-action:hover { background: var(--sun-deep); border-color: var(--sun-deep); color: var(--navy); } .ds-nav-action:focus-visible, .ds-nav-mark:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
     },
     {
-      "name": "Ruled Information Row",
+      "name": "Circular Portrait",
       "kind": "custom",
       "refersTo": "",
-      "description": "A label-and-value row for facts, experience metadata, or background details.",
-      "html": "<div class=\"ds-row\"><dt>Clients</dt><dd>Directors and business owners</dd></div>",
-      "css": ".ds-row { display: grid; gap: 0.125rem 2rem; padding-block: 1.25rem; border-top: 1px solid var(--hair); color: var(--ink); } .ds-row:first-child { border-top-color: var(--ink); } .ds-row dt { font: 600 1.0625rem/1.6 var(--sans); } .ds-row dd { margin: 0; font: 400 1.0625rem/1.6 var(--sans); } @media (min-width: 48rem) { .ds-row { grid-template-columns: 8rem minmax(0, 1fr); } }"
+      "description": "A real hero portrait clipped to a circle beside the name.",
+      "html": "<figure class=\"ds-portrait\"><img src=\"data:image/webp;base64,\" alt=\"Portrait\"></figure>",
+      "css": ".ds-portrait { width: 5rem; aspect-ratio: 1; border-radius: 50%; background: var(--tint); overflow: hidden; } .ds-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; } @media (min-width: 56rem) { .ds-portrait { width: 8.5rem; } }"
     },
     {
-      "name": "Deal Sequence",
+      "name": "Ruled Facts",
       "kind": "custom",
       "refersTo": "",
-      "description": "An ordered five-step process on the signature blue band.",
-      "html": "<ol class=\"ds-steps\"><li><h3>Find and meet the client</h3><p>New customers and existing accounts.</p></li></ol>",
-      "css": ".ds-steps { display: grid; gap: 2rem; margin: 0; padding: 0; list-style: none; } .ds-steps li { position: relative; padding-top: 1rem; border-top: 1px solid rgb(245 246 250 / 0.4); } .ds-steps li::before { content: counter(step); display: block; margin-bottom: 0.75rem; font: 400 2rem/1 var(--serif); } .ds-steps li::after { content: \"\"; position: absolute; top: -0.3125rem; left: 0; width: 0.5625rem; height: 0.5625rem; border-radius: 50%; background: var(--paper); } .ds-steps h3 { margin: 0; color: var(--paper); font: 600 1.1875rem/1.3 var(--sans); } .ds-steps p { margin: 0.375rem 0 0; color: var(--on-blue); font: 400 1rem/1.5 var(--sans); } @media (min-width: 56rem) { .ds-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; } }"
+      "description": "Four hero facts that grid below the copy, then become ruled rows beside it.",
+      "html": "<dl class=\"ds-facts\"><div><dt>Field</dt><dd>Equipment leasing and financing for businesses</dd></div><div><dt>In sales</dt><dd>Since 2016, in leasing since 2021</dd></div><div><dt>Languages</dt><dd>Croatian, English, German</dd></div><div><dt>Based in</dt><dd>Zagreb, Croatia</dd></div></dl>",
+      "css": ".ds-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem 1rem; padding-top: 1rem; border-top: 1px solid var(--ink); } .ds-facts dt { color: var(--muted); font: 400 0.875rem/1.55 var(--sans); } .ds-facts dd { font: 500 1rem/1.35 var(--sans); } @media (min-width: 56rem) { .ds-facts { grid-template-columns: 1fr; gap: 0; padding-top: 0; border-top: 0; } .ds-facts > div { padding-block: 0.625rem; border-top: 1px solid var(--hair); } .ds-facts > div:first-child { border-top-color: var(--ink); } }"
+    },
+    {
+      "name": "Dots-on-a-line Sequence",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "The deal steps and experience roles share a ruled top edge with a circular marker.",
+      "html": "<ol class=\"ds-steps\"><li><h3>Find and meet the client</h3><p>New customers and existing accounts.</p></li><li><h3>Check the risk</h3><p>A preliminary risk assessment of the client.</p></li></ol>",
+      "css": ".ds-steps { display: grid; gap: 1.125rem; margin: 0; padding: 0; list-style: none; } .ds-steps li { position: relative; padding-top: 0.875rem; border-top: 1px solid rgb(244 247 250 / 0.4); } .ds-steps li::after { content: \"\"; position: absolute; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--paper); } .ds-steps h3 { color: var(--paper); font: 600 1.0625rem/1.3 var(--sans); } .ds-steps p { margin-top: 0.125rem; color: var(--on-navy); font: 400 0.9375rem/1.45 var(--sans); } @media (min-width: 56rem) { .ds-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; } }"
+    },
+    {
+      "name": "Experience Proof",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "The current role's three-column proof group and an auto-fit row for earlier roles.",
+      "html": "<article class=\"ds-job ds-job-current\"><p class=\"ds-dates\">May 2021 to present</p><dl class=\"ds-proof\"><div><dt>Accounts</dt><dd>Winning new customers and retaining existing ones.</dd></div><div><dt>Stakeholders</dt><dd>Directors and business owners are my clients.</dd></div><div><dt>Commercial judgment</dt><dd>I do the preliminary risk assessment.</dd></div></dl></article>",
+      "css": ".ds-job { position: relative; padding-top: 0.875rem; border-top: 1px solid rgb(15 27 36 / 0.35); } .ds-job::before { content: \"\"; position: absolute; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border: 2px solid var(--navy); border-radius: 50%; background: var(--paper); } .ds-job-current::before { background: var(--navy); } .ds-proof { display: grid; gap: 0.75rem 1.5rem; } .ds-proof dt { font: 600 1rem/1.55 var(--sans); } .ds-proof dd { font: 400 1rem/1.55 var(--sans); } @media (min-width: 56rem) { .ds-job-current { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0.75rem 2rem; } .ds-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); } }"
     },
     {
       "name": "Contact Close",
       "kind": "custom",
       "refersTo": "",
-      "description": "A blue-band close with a monospace email address and repeatable contact actions.",
-      "html": "<section class=\"ds-contact\"><h2>Get in touch</h2><p class=\"ds-contact-mail\"><a href=\"mailto:hello@example.com\">hello@example.com</a></p><button class=\"ds-contact-copy\" type=\"button\">Copy email</button></section>",
-      "css": ".ds-contact { padding: 3.5rem 1.25rem; background: var(--blue); color: var(--paper); } .ds-contact h2 { margin: 0; color: var(--paper); font: 400 clamp(1.75rem, 3.2vw, 2.25rem)/1.1 var(--serif); } .ds-contact-mail { margin: 0.5rem 0 0; font: 400 clamp(1.5rem, 6vw, 3rem)/1.2 var(--serif); overflow-wrap: anywhere; } .ds-contact-mail a { color: var(--paper); text-underline-offset: 0.2em; } .ds-contact-copy { min-height: 3rem; padding: 0 1.5rem; border: 2px solid var(--paper); border-radius: 4px; background: transparent; color: var(--paper); font: 600 1rem/1 var(--sans); } .ds-contact-copy:hover { background: rgb(245 246 250 / 0.14); } .ds-contact-copy:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }"
+      "description": "A navy-band close with a monospace address and repeatable contact actions.",
+      "html": "<section class=\"ds-contact\"><h2>Get in touch</h2><p class=\"ds-contact-mail\">name [at] domain [dot] com</p><button class=\"ds-contact-copy\" type=\"button\">Copy email</button></section>",
+      "css": ".ds-contact { padding-block: 2.25rem; background: var(--navy); color: var(--paper); } .ds-contact h2 { color: var(--paper); font: 400 clamp(1.375rem, 2.4vw, 1.75rem)/1.1 var(--serif); } .ds-contact-mail { margin-top: 0.5rem; color: var(--paper); font: 500 clamp(1rem, 4.2vw, 1.75rem)/1.3 var(--mono); overflow-wrap: anywhere; } .ds-contact-copy { min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); } .ds-contact-copy:hover { background: rgb(244 247 250 / 0.14); } .ds-contact-copy:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; } @media (min-width: 56rem) { .ds-contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 4rem; } }"
     }
   ],
   "narrative": {
-    "northStar": "The Signed Offer Sheet",
-    "overview": "This is a restrained editorial system that treats the interface like a clear, personal document: cool paper, near-black ink, and one contract-blue accent. Young Serif gives names and section headings a human, printed warmth; Schibsted Grotesk keeps supporting information direct and highly legible. The density is calm rather than sparse for its own sake: wide gutters, ruled rows, and open whitespace create an ordered reading path.\n\nDepth comes from color blocks and linework rather than layered surfaces. The system is flat at rest, with no cards, shadows, or gradients. Interaction is compact and deliberate: bordered buttons, underlined links, visible focus, themed browser surfaces, and one restrained load-in moment. Print shifts the blue-led presentation back to ink and rules without changing the underlying structure.\n\nCreative language, overview voice, color names, and component philosophy are derived from the direction contract and shipped build, not user-confirmed.",
+    "northStar": "The Working Deal Sheet",
+    "overview": "The Working Deal Sheet treats the page as a compact, human account of how work gets done: cool paper for reading, navy for structure, and amber reserved for actions. The circular portrait keeps the document personal without turning it into a profile card. Young Serif carries the name and section headings; Schibsted Grotesk keeps roles, facts, controls, and supporting copy direct and legible.\n\nThe build is flat and ruled. Navy bands hold the deal sequence and contact close, while a sky tint separates the About and Background pair from the main paper surface. A shared dot-on-line top edge connects deal steps and experience roles. The current role gets three evidence columns; earlier roles stay lighter in an auto-fit row. The contact address has its own monospace treatment because it must be read exactly.\n\nCreative North Star, overview voice, and colour names were derived from the shipped build, not user-confirmed.",
     "keyCharacteristics": [
-      "Cool paper, near-black ink, and one contract-blue family.",
-      "Young Serif display warmth paired with Schibsted Grotesk utility.",
-      "Hairline-ruled structure, flat surfaces, and compact 4px-radius controls.",
-      "Responsive two-column-to-stacked composition with a single settle animation."
+      "Cool paper, ink, muted slate, and hairline structure with navy as the organising colour.",
+      "Amber pressable controls with navy text; ghost controls use navy or paper outlines according to the surface.",
+      "Young Serif display warmth paired with Schibsted Grotesk utility and one monospace address voice.",
+      "A compact portrait-led hero, ruled facts, three-column current-role proof, and a repeated dot-on-line progression motif."
     ],
     "rules": [
       {
-        "name": "The One-Ink Rule",
-        "body": "Keep emphasis inside one blue family. Do not introduce a second accent to compete with the contract blue.",
+        "name": "The Amber-Only Action Rule",
+        "body": "Amber belongs to things that can be pressed or to a focus/selection response on a navy field; it is never a decorative accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Structure Rule",
+        "body": "Navy owns bands, links, rules, and progression marks. Do not replace its structural job with a second accent.",
         "section": "colors"
       },
       {
         "name": "The Two-Voice Rule",
-        "body": "Use Young Serif for display and name-like text; use Schibsted Grotesk for supporting copy, controls, facts, and metadata.",
+        "body": "Use Young Serif for display and name-like text; use Schibsted Grotesk for supporting copy, controls, facts, and metadata. The address is the deliberate monospace exception.",
+        "section": "typography"
+      },
+      {
+        "name": "The Legible-Address Rule",
+        "body": "The contact address is the one string a visitor must read exactly, so it is set in Red Hat Mono and nowhere else. No other text uses the monospace voice.",
         "section": "typography"
       },
       {
         "name": "The Flat Surface Rule",
-        "body": "Surfaces stay flat at rest; color fields and rules establish hierarchy instead of cards, gradients, or shadow layers.",
+        "body": "Keep surfaces flat at rest; use tonal fields, rules, and progression dots to establish hierarchy instead of cards, gradients, or shadow layers.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do keep the palette to cool paper, near-black ink, muted slate, hairline, and the blue family.",
-      "Do use Young Serif for display/name-like text and Schibsted Grotesk for supporting copy and controls.",
-      "Do keep information groups legible through spacing and hairline rules.",
-      "Do theme focus, selection, caret, scrollbar, reduced motion, and print behavior from the same system."
+      "Do assign navy to structural bands, links, rules, and progression marks; use amber only for pressable or stateful controls.",
+      "Do use Young Serif for display/name-like text, Schibsted Grotesk for the information layer, and Red Hat Mono only for the address.",
+      "Do keep the real portrait circular, the facts ruled, the current role evidence-led, and the earlier roles in the responsive auto-fit row.",
+      "Do theme focus, selection, caret, scrollbar, reduced motion, and print behavior from the same palette.",
+      "Do repeat the dot-on-line motif where it explains progression: the deal sequence and the experience roles."
     ],
     "donts": [
-      "Don't introduce a second accent color.",
-      "Don't add cards, gradients, or decorative shadows.",
-      "Don't replace the paired display and body faces with a generic system display face.",
-      "Don't let responsive layouts or print output discard the ruled structure."
+      "Don't use amber as a decorative wash, illustration colour, or surface unrelated to an action or state.",
+      "Don't introduce cards, gradients, decorative shadows, or a second accent family.",
+      "Don't replace the loaded Young Serif and Schibsted Grotesk pairing with a generic system display treatment.",
+      "Don't replace the real circular portrait with a monogram or abstract placeholder on the shipped hero.",
+      "Don't restore a vertical career rail or turn the ruled top edges into unrelated ornament."
     ]
   }
 }
