@@ -111,11 +111,6 @@
         "purpose": "Action labels in filled and ghost controls.",
         "source": "assets/fonts/schibsted-grotesk-latin.woff2"
       },
-      "button-small": {
-        "displayName": "Schibsted Grotesk Small Button",
-        "purpose": "The compact top-bar action label.",
-        "source": "assets/fonts/schibsted-grotesk-latin.woff2"
-      },
       "date": {
         "displayName": "Schibsted Grotesk Date",
         "purpose": "Experience dates in the compact role layout.",
@@ -176,23 +171,7 @@
       "refersTo": "button-band-ghost",
       "description": "The paper-outlined ghost action used on navy bands.",
       "html": "<button class=\"ds-btn-band-ghost\" type=\"button\">LinkedIn</button>",
-      "css": ".ds-btn-band-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-band-ghost:hover { background: rgb(244 247 250 / 0.14); color: var(--paper); } .ds-btn-band-ghost:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }"
-    },
-    {
-      "name": "Small Top-bar Button",
-      "kind": "button",
-      "refersTo": "button-small",
-      "description": "A compact filled email action for the slim top bar.",
-      "html": "<button class=\"ds-btn-small\" type=\"button\">Email me</button>",
-      "css": ".ds-btn-small { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: 0 1rem; border: 2px solid var(--sun); border-radius: 0.25rem; background: var(--sun); color: var(--navy); font: 600 0.875rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-small:hover { background: var(--sun-deep); border-color: var(--sun-deep); color: var(--navy); } .ds-btn-small:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
-    },
-    {
-      "name": "Top Navigation",
-      "kind": "nav",
-      "refersTo": "",
-      "description": "A slim, non-sticky top bar with a serif mark and one compact amber email action.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-mark\" href=\"#top\">ML</a><a class=\"ds-nav-action\" href=\"#contact\">Email me</a></nav>",
-      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding-block: 0.625rem; } .ds-nav-mark { color: var(--ink); font: 400 1.375rem/1 var(--serif); text-decoration: none; } .ds-nav-mark:hover { color: var(--navy); } .ds-nav-action { display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 1rem; border: 2px solid var(--sun); border-radius: 0.25rem; background: var(--sun); color: var(--navy); font: 600 0.875rem/1 var(--sans); text-decoration: none; } .ds-nav-action:hover { background: var(--sun-deep); border-color: var(--sun-deep); color: var(--navy); } .ds-nav-action:focus-visible, .ds-nav-mark:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }"
+      "css": ".ds-btn-band-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s; } .ds-btn-band-ghost:hover { background: color-mix(in srgb, var(--paper) 14%, transparent); color: var(--paper); } .ds-btn-band-ghost:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }"
     },
     {
       "name": "Circular Portrait",
@@ -216,15 +195,15 @@
       "refersTo": "",
       "description": "The deal steps and experience roles share a ruled top edge with a circular marker.",
       "html": "<ol class=\"ds-steps\"><li><h3>Find and meet the client</h3><p>New customers and existing accounts.</p></li><li><h3>Check the risk</h3><p>A preliminary risk assessment of the client.</p></li></ol>",
-      "css": ".ds-steps { display: grid; gap: 1.125rem; margin: 0; padding: 0; list-style: none; } .ds-steps li { position: relative; padding-top: 0.875rem; border-top: 1px solid rgb(244 247 250 / 0.4); } .ds-steps li::after { content: \"\"; position: absolute; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--paper); } .ds-steps h3 { color: var(--paper); font: 600 1.0625rem/1.3 var(--sans); } .ds-steps p { margin-top: 0.125rem; color: var(--on-navy); font: 400 0.9375rem/1.45 var(--sans); } @media (min-width: 56rem) { .ds-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; } }"
+      "css": ".ds-steps { display: grid; gap: 1.125rem; margin: 0; padding: 0; list-style: none; } .ds-steps li { position: relative; padding-top: 0.875rem; border-top: 1px solid color-mix(in srgb, var(--paper) 40%, transparent); } .ds-steps li::after { content: \"\"; position: absolute; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--paper); } .ds-steps h3 { color: var(--paper); font: 600 1.0625rem/1.3 var(--sans); } .ds-steps p { margin-top: 0.125rem; color: var(--on-navy); font: 400 0.9375rem/1.45 var(--sans); } @media (min-width: 56rem) { .ds-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; } }"
     },
     {
-      "name": "Experience Proof",
+      "name": "Experience Timeline",
       "kind": "custom",
       "refersTo": "",
-      "description": "The current role's three-column proof group and an auto-fit row for earlier roles.",
-      "html": "<article class=\"ds-job ds-job-current\"><p class=\"ds-dates\">May 2021 to present</p><dl class=\"ds-proof\"><div><dt>Accounts</dt><dd>Winning new customers and retaining existing ones.</dd></div><div><dt>Stakeholders</dt><dd>Directors and business owners are my clients.</dd></div><div><dt>Commercial judgment</dt><dd>I do the preliminary risk assessment.</dd></div></dl></article>",
-      "css": ".ds-job { position: relative; padding-top: 0.875rem; border-top: 1px solid rgb(15 27 36 / 0.35); } .ds-job::before { content: \"\"; position: absolute; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border: 2px solid var(--navy); border-radius: 50%; background: var(--paper); } .ds-job-current::before { background: var(--navy); } .ds-proof { display: grid; gap: 0.75rem 1.5rem; } .ds-proof dt { font: 600 1rem/1.55 var(--sans); } .ds-proof dd { font: 400 1rem/1.55 var(--sans); } @media (min-width: 56rem) { .ds-job-current { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0.75rem 2rem; } .ds-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); } }"
+      "description": "A newest-first role list on a navy spine. The current role has a filled dot, a navy rule and three proof columns; earlier roles have hollow dots and quiet rules.",
+      "html": "<ol class=\"ds-jobs\"><li class=\"ds-job ds-job-current\"><p class=\"ds-dates\">May 2021 to present</p><dl class=\"ds-proof\"><div><dt>Accounts</dt><dd>Winning new customers and retaining existing ones.</dd></div><div><dt>Stakeholders</dt><dd>Directors and business owners are my clients.</dd></div><div><dt>Commercial judgment</dt><dd>I do the preliminary risk assessment.</dd></div></dl></li><li class=\"ds-job\"><p class=\"ds-dates\">Jun 2020 to May 2021</p><p class=\"ds-company\">Frigo Marine, Zagreb</p></li></ol>",
+      "css": ".ds-jobs { display: grid; gap: 1.75rem; margin: 0; padding: 0; list-style: none; } .ds-job { position: relative; display: grid; gap: 0.75rem 2rem; padding: 0.875rem 0 0 1.75rem; border-top: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); } .ds-job::before { content: \"\"; position: absolute; z-index: 1; top: -0.375rem; left: 0; width: 0.75rem; height: 0.75rem; border: 2px solid var(--navy); border-radius: 50%; background: var(--paper); } .ds-job:not(:last-child)::after { content: \"\"; position: absolute; top: 0; bottom: -1.75rem; left: calc(0.375rem - 1px); width: 2px; background: color-mix(in srgb, var(--navy) 45%, transparent); } .ds-job-current { border-top-color: var(--navy); } .ds-job-current::before { background: var(--navy); } .ds-dates { color: var(--muted); font: 600 0.9375rem/1.55 var(--sans); } .ds-job-current .ds-dates { color: var(--navy); } .ds-company { color: var(--muted); } .ds-proof { display: grid; gap: 0.75rem 1.5rem; } .ds-proof dt { font: 600 1rem/1.55 var(--sans); } .ds-proof dd { font: 400 1rem/1.55 var(--sans); } @media (min-width: 72rem) { .ds-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); } }"
     },
     {
       "name": "Contact Close",
@@ -232,18 +211,13 @@
       "refersTo": "",
       "description": "A navy-band close with a monospace address and repeatable contact actions.",
       "html": "<section class=\"ds-contact\"><h2>Get in touch</h2><p class=\"ds-contact-mail\">name [at] domain [dot] com</p><button class=\"ds-contact-copy\" type=\"button\">Copy email</button></section>",
-      "css": ".ds-contact { padding-block: 2.25rem; background: var(--navy); color: var(--paper); } .ds-contact h2 { color: var(--paper); font: 400 clamp(1.375rem, 2.4vw, 1.75rem)/1.1 var(--serif); } .ds-contact-mail { margin-top: 0.5rem; color: var(--paper); font: 500 clamp(1rem, 4.2vw, 1.75rem)/1.3 var(--mono); overflow-wrap: anywhere; } .ds-contact-copy { min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); } .ds-contact-copy:hover { background: rgb(244 247 250 / 0.14); } .ds-contact-copy:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; } @media (min-width: 56rem) { .ds-contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 4rem; } }"
+      "css": ".ds-contact { padding-block: 2.25rem; background: var(--navy); color: var(--paper); } .ds-contact h2 { color: var(--paper); font: 400 clamp(1.375rem, 2.4vw, 1.75rem)/1.1 var(--serif); } .ds-contact-mail { margin-top: 0.5rem; color: var(--paper); font: 500 clamp(1rem, 4.2vw, 1.75rem)/1.3 var(--mono); overflow-wrap: anywhere; } .ds-contact-copy { min-height: 2.75rem; padding: 0 1.25rem; border: 2px solid var(--paper); border-radius: 0.25rem; background: transparent; color: var(--paper); font: 600 0.9375rem/1 var(--sans); } .ds-contact-copy:hover { background: color-mix(in srgb, var(--paper) 14%, transparent); } .ds-contact-copy:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; } @media (min-width: 56rem) { .ds-contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 4rem; } }"
     }
   ],
   "narrative": {
     "northStar": "The Working Deal Sheet",
-    "overview": "The Working Deal Sheet treats the page as a compact, human account of how work gets done: cool paper for reading, navy for structure, and amber reserved for actions. The circular portrait keeps the document personal without turning it into a profile card. Young Serif carries the name and section headings; Schibsted Grotesk keeps roles, facts, controls, and supporting copy direct and legible.\n\nThe build is flat and ruled. Navy bands hold the deal sequence and contact close, while a sky tint separates the About and Background pair from the main paper surface. A shared dot-on-line top edge connects deal steps and experience roles. The current role gets three evidence columns; earlier roles stay lighter in an auto-fit row. The contact address has its own monospace treatment because it must be read exactly.\n\nCreative North Star, overview voice, and colour names were derived from the shipped build, not user-confirmed.",
-    "keyCharacteristics": [
-      "Cool paper, ink, muted slate, and hairline structure with navy as the organising colour.",
-      "Amber pressable controls with navy text; ghost controls use navy or paper outlines according to the surface.",
-      "Young Serif display warmth paired with Schibsted Grotesk utility and one monospace address voice.",
-      "A compact portrait-led hero, ruled facts, three-column current-role proof, and a repeated dot-on-line progression motif."
-    ],
+    "overview": "The Working Deal Sheet treats the page as a compact, human account of how work gets done: cool paper for reading, navy for structure, and amber reserved for actions. The circular portrait keeps the document personal without turning it into a profile card. Young Serif carries the name and section headings; Schibsted Grotesk keeps roles, facts, controls, and supporting copy direct and legible.\n\nThe build is flat and ruled. Navy bands hold the deal sequence and contact close, while a sky tint separates the About and Background pair from the main paper surface. A shared dot-on-line top edge connects deal steps and experience roles. Experience is one newest-first timeline: a navy spine joins the roles, the current role gets three evidence columns, and earlier roles stay lighter. The contact address has its own monospace treatment because it must be read exactly.\n\nCreative North Star, overview voice, and colour names were derived from the shipped build, not user-confirmed.",
+    "keyCharacteristics": ["Cool paper, ink, muted slate, and hairline structure with navy as the organising colour.", "Amber pressable controls with navy text; ghost controls use navy or paper outlines according to the surface.", "Young Serif display warmth paired with Schibsted Grotesk utility and one monospace address voice.", "A compact portrait-led hero, ruled facts, three-column current-role proof, and a repeated dot-on-line progression motif."],
     "rules": [
       {
         "name": "The Amber-Only Action Rule",
@@ -271,19 +245,7 @@
         "section": "elevation"
       }
     ],
-    "dos": [
-      "Do assign navy to structural bands, links, rules, and progression marks; use amber only for pressable or stateful controls.",
-      "Do use Young Serif for display/name-like text, Schibsted Grotesk for the information layer, and Red Hat Mono only for the address.",
-      "Do keep the real portrait circular, the facts ruled, the current role evidence-led, and the earlier roles in the responsive auto-fit row.",
-      "Do theme focus, selection, caret, scrollbar, reduced motion, and print behavior from the same palette.",
-      "Do repeat the dot-on-line motif where it explains progression: the deal sequence and the experience roles."
-    ],
-    "donts": [
-      "Don't use amber as a decorative wash, illustration colour, or surface unrelated to an action or state.",
-      "Don't introduce cards, gradients, decorative shadows, or a second accent family.",
-      "Don't replace the loaded Young Serif and Schibsted Grotesk pairing with a generic system display treatment.",
-      "Don't replace the real circular portrait with a monogram or abstract placeholder on the shipped hero.",
-      "Don't restore a vertical career rail or turn the ruled top edges into unrelated ornament."
-    ]
+    "dos": ["Do assign navy to structural bands, links, rules, and progression marks; use amber only for pressable or stateful controls.", "Do use Young Serif for display/name-like text, Schibsted Grotesk for the information layer, and Red Hat Mono only for the address.", "Do keep the real portrait circular, the facts ruled, the current role evidence-led, and the roles on one newest-first spine.", "Do theme focus, selection, caret, scrollbar, reduced motion, and print behavior from the same palette.", "Do repeat the dot-on-line motif where it explains progression: the deal sequence and the experience roles."],
+    "donts": ["Don't use amber as a decorative wash, illustration colour, or surface unrelated to an action or state.", "Don't introduce cards, gradients, decorative shadows, or a second accent family.", "Don't replace the loaded Young Serif and Schibsted Grotesk pairing with a generic system display treatment.", "Don't replace the real circular portrait with a monogram or abstract placeholder on the shipped hero.", "Don't add more vertical rails, year labels, or progress decoration to the experience timeline, or turn the ruled top edges into unrelated ornament."]
   }
 }

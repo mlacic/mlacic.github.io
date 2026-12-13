@@ -59,11 +59,6 @@ typography:
     fontSize: "0.9375rem"
     fontWeight: 600
     lineHeight: 1
-  button-small:
-    fontFamily: 'Schibsted Grotesk, system-ui, -apple-system, "Segoe UI", sans-serif'
-    fontSize: "0.875rem"
-    fontWeight: 600
-    lineHeight: 1
   date:
     fontFamily: 'Schibsted Grotesk, system-ui, -apple-system, "Segoe UI", sans-serif'
     fontSize: "0.9375rem"
@@ -106,13 +101,6 @@ components:
     rounded: "{rounded.sm}"
     padding: "0 1.25rem"
     height: "2.75rem"
-  button-small:
-    backgroundColor: "{colors.sun}"
-    textColor: "{colors.navy}"
-    typography: "{typography.button-small}"
-    rounded: "{rounded.sm}"
-    padding: "0 1rem"
-    height: "2.25rem"
 ---
 
 # Design System: Personal Site
@@ -123,7 +111,7 @@ components:
 
 The Working Deal Sheet treats the page as a compact, human account of how work gets done: cool paper for reading, navy for structure, and amber reserved for actions. The circular portrait keeps the document personal without turning it into a profile card. Young Serif carries the name and section headings; Schibsted Grotesk keeps roles, facts, controls, and supporting copy direct and legible.
 
-The build is flat and ruled. Navy bands hold the deal sequence and contact close, while a sky tint separates the About and Background pair from the main paper surface. A shared dot-on-line top edge connects deal steps and experience roles. The current role gets three evidence columns; earlier roles stay lighter in an auto-fit row. The contact address has its own monospace treatment because it must be read exactly.
+The build is flat and ruled. Navy bands hold the deal sequence and contact close, while a sky tint separates the About and Background pair from the main paper surface. A shared dot-on-line top edge connects deal steps and experience roles. Experience is one newest-first timeline: a navy spine joins the roles, the current role gets three evidence columns, and earlier roles stay lighter. The contact address has its own monospace treatment because it must be read exactly.
 
 Creative North Star, overview voice, and colour names were derived from the shipped build, not user-confirmed.
 
@@ -155,6 +143,8 @@ The palette is a cool paper-and-ink base where navy carries structure and links,
 - **Muted Slate** (`{colors.muted}`): Supporting descriptions, places, and section leads.
 - **Cool Hairline** (`{colors.hairline}`): Low-contrast dividers and inactive ruled structure.
 
+Rules on navy and the ruled rows are paper or ink mixed with transparency (`color-mix`, `--rule-on-navy`), not additional palette colours.
+
 ### Named Rules
 **The Amber-Only Action Rule.** Amber belongs to things that can be pressed or to a focus/selection response on a navy field; it is never a decorative accent.
 
@@ -177,7 +167,7 @@ The palette is a cool paper-and-ink base where navy carries structure and links,
 - **Lede** (`{typography.lede}`): The hero introduction.
 - **Label and date** (`{typography.label}`, `{typography.date}`): Fact labels, compact metadata, and experience dates.
 - **Steps** (`{typography.steps}`): Supporting descriptions in the deal sequence.
-- **Button** (`{typography.button}`): Pressable control labels; the top-bar variant uses `{typography.button-small}`.
+- **Button** (`{typography.button}`): Pressable control labels.
 - **Address** (`{typography.address}`): The contact address only.
 
 ### Named Rules
@@ -187,13 +177,13 @@ The palette is a cool paper-and-ink base where navy carries structure and links,
 
 ## Layout
 
-The page uses a centered wrapper capped at 70rem with a responsive gutter (`{spacing.gutter}`). All main sections and navy bands share the compact vertical rhythm `{spacing.section}`. The top bar is a slim row; the hero keeps its portrait and name together, then places the lede and actions below.
+The page uses a centered wrapper capped at 70rem with a responsive gutter (`{spacing.gutter}`). All main sections and navy bands share the compact vertical rhythm `{spacing.section}`. The page opens straight on the hero, with no header or navigation. The hero keeps its portrait and name together, then places the lede and actions below.
 
 On compact screens the hero facts are a 2x2 grid below the copy. From 56rem, the hero becomes a two-column layout with a 17rem facts column: the portrait grows from 5rem to 8.5rem beside the name, and the four facts become ruled rows to the right. Below 30rem, the first hero action takes a full row.
 
-The five deal steps stack on narrow screens and become equal columns from 56rem. Experience keeps the current role full width; from 56rem its metadata sits in a 14rem column beside three proof columns, while earlier roles use an auto-fit row with a 15rem minimum. About and Background share one tinted section and become a 7:5 side-by-side layout from 56rem. The contact band becomes a 1:2 two-column layout at the same breakpoint.
+The five deal steps stack on narrow screens and become equal columns from 56rem. Experience is a single newest-first list of roles on a navy spine. From 56rem each role puts its dates, title, and company in a 15rem column beside its content; the current role's three proof columns appear from 72rem and stack below that. About and Background share one tinted section and become a 7:5 side-by-side layout from 56rem. The contact band becomes a 1:2 two-column layout at the same breakpoint.
 
-The build has no vertical career rail. Full-width rules, dots, and compact gaps carry the progression cue instead. Print styles compress the rhythm, remove browser-only controls and the portrait, and keep the information structure usable on paper.
+The only vertical element is the experience spine, a 2px navy line at 45% opacity that links the role markers. Print styles compress the rhythm, remove browser-only controls and the portrait, and keep the information structure usable on paper.
 
 ## Elevation & Depth
 
@@ -216,12 +206,6 @@ The controls are compact, tactile actions with a clear primary/secondary hierarc
 - **Primary:** Amber background, navy text, standard button typography, and `0 1.25rem` horizontal padding from `{components.button-primary}`.
 - **Hover / Focus:** Primary hover uses deep amber. Focus-visible uses a 3px navy outline on paper and a 3px amber outline on navy bands, both with a 3px offset.
 - **Ghost:** Transparent background with a navy outline and navy text; hover uses the quiet sky surface. On navy bands, the outline and text switch to paper and the hover uses a restrained paper tint.
-- **Small:** The top-bar action keeps the filled language at a 2.25rem minimum height and `0 1rem` horizontal padding.
-
-### Top Bar
-The top bar is a slim, non-sticky navigation row rather than a navigation panel.
-- **Style:** A centered wrapper places the serif mark at the start and one small amber email action at the end, with `0.625rem` vertical padding.
-- **States:** The mark shifts from ink to navy on hover; the action follows the small primary button states. There is no menu surface or card-like navigation container.
 
 ### Hero Identity and Facts
 The hero's identity block makes the portrait part of the heading rather than a separate profile tile.
@@ -235,10 +219,10 @@ The five-step sequence is the signature navy-band component.
 - **Content treatment:** Step headings use paper; supporting descriptions use `{colors.on-navy}`. The same dots-on-a-line top-edge geometry is used by experience roles.
 
 ### Experience Roles
-Experience uses evidence and progression rules rather than cards or a rail.
-- **Current role:** A full-width ruled entry holds metadata at the side from 56rem and three proof columns for accounts, stakeholders, and commercial judgment.
-- **Earlier roles:** Three ruled entries flow into an auto-fit row with a 15rem minimum and keep their dates, titles, companies, and concise lists readable.
-- **Motif:** Every role has a ruled top edge and a circular marker; the current role uses a filled navy dot and earlier roles use paper fill with a navy outline.
+Experience reads as a timeline rather than a set of cards: one newest-first list, a navy spine, and a ruled top edge per role.
+- **Current role:** Ruled in solid navy, with a filled navy dot, navy dates, a larger title, and an ink company line. Three proof columns (accounts, stakeholders, commercial judgment) appear from 72rem.
+- **Earlier roles:** Ruled with a quiet ink hairline, hollow dots, and muted dates and company lines, with a concise bullet list beside them. They stack below the current role in reverse chronological order.
+- **Motif:** Every role has a ruled top edge and a circular marker on the spine. The current role's marker is filled navy and earlier markers use paper fill with a navy outline. The spine runs from the current marker to the oldest and carries the sense of progress; it has no label of its own.
 
 ### Contact Close
 The contact close repeats the page's primary action path in a navy band.
@@ -251,7 +235,7 @@ The contact close repeats the page's primary action path in a navy band.
 ### Do:
 - **Do assign navy to structural bands, links, rules, and progression marks; use amber only for pressable or stateful controls.**
 - **Do use Young Serif for display/name-like text, Schibsted Grotesk for the information layer, and Red Hat Mono only for the address.**
-- **Do keep the real portrait circular, the facts ruled, the current role evidence-led, and the earlier roles in the responsive auto-fit row.**
+- **Do keep the real portrait circular, the facts ruled, the current role evidence-led, and the roles on one newest-first spine.**
 - **Do theme focus, selection, caret, scrollbar, reduced motion, and print behavior from the same palette.**
 - **Do repeat the dot-on-line motif where it explains progression: the deal sequence and the experience roles.**
 
@@ -260,4 +244,4 @@ The contact close repeats the page's primary action path in a navy band.
 - **Don't introduce cards, gradients, decorative shadows, or a second accent family.**
 - **Don't replace the loaded Young Serif and Schibsted Grotesk pairing with a generic system display treatment.**
 - **Don't replace the real circular portrait with a monogram or abstract placeholder on the shipped hero.**
-- **Don't restore a vertical career rail or turn the ruled top edges into unrelated ornament.**
+- **Don't add more vertical rails, year labels, or progress decoration to the experience timeline, or turn the ruled top edges into unrelated ornament.**
